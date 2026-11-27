@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SVG Graphical Art</title>
+<style>
+  body { margin:0; padding:32px 20px 48px; background:#FBF8F7; color:#3b2f2b; font-family:Georgia, "Times New Roman", serif; }
+  header { max-width:1000px; margin:0 auto 28px; }
+  h1 { margin:0 0 6px; font-size:1.8rem; }
+  p { margin:0; }
+  a { color:#0A8581; }
+  a:focus-visible { outline:3px solid #F9C933; outline-offset:2px; }
+  .gallery { max-width:1000px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, max-content)); gap:28px 24px; justify-content:center; }
+  figure { margin:0; width:200px; }
+  svg { display:block; border:5px solid #FF9A8D; box-sizing:content-box; }
+  figcaption { margin-top:8px; font-size:.85rem; font-weight:bold; text-align:center; line-height:1.3; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SVG Graphical Art</h1>
+  <p>Seven 200 &times; 300 compositions built from SVG shapes. <a href="../index.html">Back to homepage</a></p>
+</header>
+<main class="gallery">
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FFFFFF" role="img" aria-label="Circles and Line">
+    <line x1="10" y1="105" x2="135" y2="105" stroke="#FF9A8D" stroke-width="4"/>
+    <line x1="30" y1="20" x2="30" y2="120" stroke="#FF9A8D" stroke-width="4"/>
+    <line x1="95" y1="180" x2="95" y2="290" stroke="#FF9A8D" stroke-width="4"/>
+    <line x1="95" y1="200" x2="190" y2="200" stroke="#FF9A8D" stroke-width="4"/>
+    <line x1="120" y1="60" x2="120" y2="130" stroke="#FF9A8D" stroke-width="3"/>
+    <circle cx="60" cy="60" r="38" fill="#FF9A8D"/>
+    <circle cx="64" cy="62" r="27.36" fill="#FFFFFF"/>
+    <circle cx="66" cy="63" r="15.959999999999999" fill="#0FB5B0"/>
+    <circle cx="150" cy="50" r="26" fill="#FF9A8D"/>
+    <circle cx="154" cy="52" r="18.72" fill="#FFFFFF"/>
+    <circle cx="156" cy="53" r="10.92" fill="#0FB5B0"/>
+    <circle cx="110" cy="145" r="40" fill="#FF9A8D"/>
+    <circle cx="114" cy="147" r="28.799999999999997" fill="#FFFFFF"/>
+    <circle cx="116" cy="148" r="16.8" fill="#0FB5B0"/>
+    <circle cx="55" cy="235" r="36" fill="#FF9A8D"/>
+    <circle cx="59" cy="237" r="25.919999999999998" fill="#FFFFFF"/>
+    <circle cx="61" cy="238" r="15.12" fill="#0FB5B0"/>
+    <circle cx="145" cy="245" r="32" fill="#FF9A8D"/>
+    <circle cx="149" cy="247" r="23.04" fill="#FFFFFF"/>
+    <circle cx="151" cy="248" r="13.44" fill="#0FB5B0"/>
+    </svg>
+    <figcaption>1. Circles and Line</figcaption>
+  </figure>
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FF9A8D" role="img" aria-label="Rectangle and Circle">
+    <rect x="12" y="20" width="176" height="70" fill="#0FB5B0"/>
+    <circle cx="35" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="70" cy="66" r="9" fill="#FF9A8D"/>
+    <circle cx="105" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="140" cy="66" r="9" fill="#FF9A8D"/>
+    <circle cx="170" cy="42" r="9" fill="#FF9A8D"/>
+    <rect x="12" y="110" width="176" height="70" fill="#0FB5B0"/>
+    <circle cx="30" cy="156" r="9" fill="#FF9A8D"/>
+    <circle cx="60" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="100" cy="156" r="9" fill="#FF9A8D"/>
+    <circle cx="135" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="165" cy="156" r="9" fill="#FF9A8D"/>
+    <rect x="12" y="200" width="176" height="70" fill="#0FB5B0"/>
+    <circle cx="35" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="70" cy="246" r="9" fill="#FF9A8D"/>
+    <circle cx="105" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="140" cy="246" r="9" fill="#FF9A8D"/>
+    <circle cx="170" cy="222" r="9" fill="#FF9A8D"/>
+    </svg>
+    <figcaption>2. Rectangle and Circle</figcaption>
+  </figure>
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FFFFFF" role="img" aria-label="Polyline and Circle">
+    <polyline points="0,40 25,20 50,40 75,20 100,40 125,20 150,40 175,20 200,40" fill="none" stroke="#FF9A8D" stroke-width="12"/>
+    <polyline points="0,54 25,34 50,54 75,34 100,54 125,34 150,54 175,34 200,54" fill="none" stroke="#0FB5B0" stroke-width="12"/>
+    <polyline points="0,68 25,48 50,68 75,48 100,68 125,48 150,68 175,48 200,68" fill="none" stroke="#F9C933" stroke-width="12"/>
+    <polyline points="0,82 25,62 50,82 75,62 100,82 125,62 150,82 175,62 200,82" fill="none" stroke="#F72B34" stroke-width="12"/>
+    <circle cx="25" cy="115" r="9" fill="#BDB0A9"/>
+    <circle cx="75" cy="115" r="9" fill="#BDB0A9"/>
+    <circle cx="125" cy="115" r="9" fill="#BDB0A9"/>
+    <circle cx="175" cy="115" r="9" fill="#BDB0A9"/>
+    <polyline points="0,145 25,125 50,145 75,125 100,145 125,125 150,145 175,125 200,145" fill="none" stroke="#F72B34" stroke-width="12"/>
+    <polyline points="0,159 25,139 50,159 75,139 100,159 125,139 150,159 175,139 200,159" fill="none" stroke="#F9C933" stroke-width="12"/>
+    <polyline points="0,173 25,153 50,173 75,153 100,173 125,153 150,173 175,153 200,173" fill="none" stroke="#86675A" stroke-width="12"/>
+    <polyline points="0,187 25,167 50,187 75,167 100,187 125,167 150,187 175,167 200,187" fill="none" stroke="#FF9A8D" stroke-width="12"/>
+    <circle cx="25" cy="218" r="9" fill="#BDB0A9"/>
+    <circle cx="75" cy="218" r="9" fill="#BDB0A9"/>
+    <circle cx="125" cy="218" r="9" fill="#BDB0A9"/>
+    <circle cx="175" cy="218" r="9" fill="#BDB0A9"/>
+    <polyline points="0,250 25,230 50,250 75,230 100,250 125,230 150,250 175,230 200,250" fill="none" stroke="#FF9A8D" stroke-width="12"/>
+    <polyline points="0,264 25,244 50,264 75,244 100,264 125,244 150,264 175,244 200,264" fill="none" stroke="#0FB5B0" stroke-width="12"/>
+    <polyline points="0,278 25,258 50,278 75,258 100,278 125,258 150,278 175,258 200,278" fill="none" stroke="#F9C933" stroke-width="12"/>
+    </svg>
+    <figcaption>3. Polyline and Circle</figcaption>
+  </figure>
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FFFFFF" role="img" aria-label="Ellipse and Polyline">
+    <polyline points="0,40 25,20 50,40 75,20 100,40 125,20 150,40 175,20 200,40" fill="none" stroke="#FF9A8D" stroke-width="12"/>
+    <polyline points="0,54 25,34 50,54 75,34 100,54 125,34 150,54 175,34 200,54" fill="none" stroke="#0FB5B0" stroke-width="12"/>
+    <polyline points="0,68 25,48 50,68 75,48 100,68 125,48 150,68 175,48 200,68" fill="none" stroke="#F9C933" stroke-width="12"/>
+    <polyline points="0,82 25,62 50,82 75,62 100,82 125,62 150,82 175,62 200,82" fill="none" stroke="#F72B34" stroke-width="12"/>
+    <ellipse cx="35" cy="155" rx="18" ry="30" fill="#BDB0A9"/>
+    <ellipse cx="100" cy="155" rx="18" ry="30" fill="#BDB0A9"/>
+    <ellipse cx="165" cy="155" rx="18" ry="30" fill="#BDB0A9"/>
+    <polyline points="0,218 25,198 50,218 75,198 100,218 125,198 150,218 175,198 200,218" fill="none" stroke="#F72B34" stroke-width="12"/>
+    <polyline points="0,232 25,212 50,232 75,212 100,232 125,212 150,232 175,212 200,232" fill="none" stroke="#F9C933" stroke-width="12"/>
+    <polyline points="0,246 25,226 50,246 75,226 100,246 125,226 150,246 175,226 200,246" fill="none" stroke="#0FB5B0" stroke-width="12"/>
+    <polyline points="0,260 25,240 50,260 75,240 100,260 125,240 150,260 175,240 200,260" fill="none" stroke="#FF9A8D" stroke-width="12"/>
+    </svg>
+    <figcaption>4. Ellipse and Polyline</figcaption>
+  </figure>
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FF9A8D" role="img" aria-label="Line, Rectangle and Circle">
+    <rect x="10" y="22" width="180" height="40" fill="#0FB5B0"/>
+    <circle cx="30" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="58" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="86" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="114" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="142" cy="42" r="9" fill="#FF9A8D"/>
+    <circle cx="170" cy="42" r="9" fill="#FF9A8D"/>
+    <line x1="14" y1="72" x2="14" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="32" y1="72" x2="32" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="50" y1="72" x2="50" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="68" y1="72" x2="68" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="86" y1="72" x2="86" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="104" y1="72" x2="104" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="122" y1="72" x2="122" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="140" y1="72" x2="140" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="158" y1="72" x2="158" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="176" y1="72" x2="176" y2="102" stroke="#0FB5B0" stroke-width="6"/>
+    <rect x="10" y="112" width="180" height="40" fill="#0FB5B0"/>
+    <circle cx="30" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="58" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="86" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="114" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="142" cy="132" r="9" fill="#FF9A8D"/>
+    <circle cx="170" cy="132" r="9" fill="#FF9A8D"/>
+    <line x1="14" y1="162" x2="14" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="32" y1="162" x2="32" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="50" y1="162" x2="50" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="68" y1="162" x2="68" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="86" y1="162" x2="86" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="104" y1="162" x2="104" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="122" y1="162" x2="122" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="140" y1="162" x2="140" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="158" y1="162" x2="158" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="176" y1="162" x2="176" y2="192" stroke="#0FB5B0" stroke-width="6"/>
+    <rect x="10" y="202" width="180" height="40" fill="#0FB5B0"/>
+    <circle cx="30" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="58" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="86" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="114" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="142" cy="222" r="9" fill="#FF9A8D"/>
+    <circle cx="170" cy="222" r="9" fill="#FF9A8D"/>
+    <line x1="14" y1="252" x2="14" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="32" y1="252" x2="32" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="50" y1="252" x2="50" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="68" y1="252" x2="68" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="86" y1="252" x2="86" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="104" y1="252" x2="104" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="122" y1="252" x2="122" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="140" y1="252" x2="140" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="158" y1="252" x2="158" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    <line x1="176" y1="252" x2="176" y2="282" stroke="#0FB5B0" stroke-width="6"/>
+    </svg>
+    <figcaption>5. Line, Rectangle and Circle</figcaption>
+  </figure>
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FFFFFF" role="img" aria-label="Polyline and Polygon">
+    <polyline points="0,40 25,16 50,40 75,16 100,40 125,16 150,40 175,16 200,40" fill="none" stroke="#0FB5B0" stroke-width="16"/>
+    <polyline points="0,80 25,56 50,80 75,56 100,80 125,56 150,80 175,56 200,80" fill="none" stroke="#FF9A8D" stroke-width="16"/>
+    <polyline points="0,120 25,96 50,120 75,96 100,120 125,96 150,120 175,96 200,120" fill="none" stroke="#0FB5B0" stroke-width="16"/>
+    <polyline points="0,160 25,136 50,160 75,136 100,160 125,136 150,160 175,136 200,160" fill="none" stroke="#FF9A8D" stroke-width="16"/>
+    <polyline points="0,200 25,176 50,200 75,176 100,200 125,176 150,200 175,176 200,200" fill="none" stroke="#0FB5B0" stroke-width="16"/>
+    <polyline points="0,240 25,216 50,240 75,216 100,240 125,216 150,240 175,216 200,240" fill="none" stroke="#FF9A8D" stroke-width="16"/>
+    <polyline points="0,280 25,256 50,280 75,256 100,280 125,256 150,280 175,256 200,280" fill="none" stroke="#0FB5B0" stroke-width="16"/>
+    <polygon points="138.1,122.0 100.0,144.0 61.9,122.0 61.9,78.0 100.0,56.0 138.1,78.0" fill="#FF9A8D"/>
+    <polygon points="138.1,227.0 100.0,249.0 61.9,227.0 61.9,183.0 100.0,161.0 138.1,183.0" fill="#0FB5B0"/>
+    </svg>
+    <figcaption>6. Polyline and Polygon</figcaption>
+  </figure>
+  <figure>
+    <svg width="200" height="300" viewBox="0 0 200 300" style="background:#FF9A8D" role="img" aria-label="Circle, Rectangle, Polyline, Polygon and Ellipse">
+    <rect x="0" y="0" width="200" height="165" fill="#0FB5B0"/>
+    <rect x="112" y="0" width="14" height="165" fill="#86675A"/>
+    <line x1="25" y1="0" x2="25" y2="45" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="25" cy="45" r="12" fill="#FF9A8D"/>
+    <line x1="55" y1="0" x2="55" y2="70" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="55" cy="70" r="14" fill="#FF9A8D"/>
+    <line x1="90" y1="0" x2="90" y2="60" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="90" cy="60" r="10" fill="#FF9A8D"/>
+    <line x1="150" y1="0" x2="150" y2="70" stroke="#FF9A8D" stroke-width="3"/>
+    <circle cx="150" cy="70" r="18" fill="#86675A"/>
+    <line x1="175" y1="0" x2="175" y2="30" stroke="#FF9A8D" stroke-width="3"/>
+    <circle cx="175" cy="30" r="10" fill="#0FB5B0"/>
+    <line x1="185" y1="0" x2="185" y2="95" stroke="#FF9A8D" stroke-width="3"/>
+    <circle cx="185" cy="95" r="14" fill="#0FB5B0"/>
+    <polyline points="0,185 25,167 50,185 75,167 100,185 125,167 150,185 175,167 200,185" fill="none" stroke="#BDB0A9" stroke-width="12"/>
+    <polyline points="0,199 25,181 50,199 75,181 100,199 125,181 150,199 175,181 200,199" fill="none" stroke="#FFFFFF" stroke-width="12"/>
+    <polyline points="0,213 25,195 50,213 75,195 100,213 125,195 150,213 175,195 200,213" fill="none" stroke="#BDB0A9" stroke-width="12"/>
+    <polyline points="0,227 25,209 50,227 75,209 100,227 125,209 150,227 175,209 200,227" fill="none" stroke="#86675A" stroke-width="12"/>
+    <polyline points="0,241 25,223 50,241 75,223 100,241 125,223 150,241 175,223 200,241" fill="none" stroke="#BDB0A9" stroke-width="12"/>
+    <polyline points="0,255 25,237 50,255 75,237 100,255 125,237 150,255 175,237 200,255" fill="none" stroke="#86675A" stroke-width="12"/>
+    <polyline points="0,269 25,251 50,269 75,251 100,269 125,251 150,269 175,251 200,269" fill="none" stroke="#BDB0A9" stroke-width="12"/>
+    <polygon points="59.3,232.0 42.0,242.0 24.7,232.0 24.7,212.0 42.0,202.0 59.3,212.0" fill="#FF9A8D"/>
+    <ellipse cx="100" cy="222" rx="14" ry="26" fill="#FF9A8D"/>
+    <polygon points="175.3,232.0 158.0,242.0 140.7,232.0 140.7,212.0 158.0,202.0 175.3,212.0" fill="#FF9A8D"/>
+    </svg>
+    <figcaption>7. Circle, Rectangle, Polyline, Polygon and Ellipse</figcaption>
+  </figure>
+</main>
+</body>
+</html>
